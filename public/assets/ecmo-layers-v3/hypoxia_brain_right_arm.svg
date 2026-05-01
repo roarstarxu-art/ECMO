@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg baseProfile="full" height="1800" version="1.1" viewBox="0 0 1200 1800" width="1200" xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><style type="text/css"><![CDATA[
+        .soft-line { stroke-linecap: round; stroke-linejoin: round; }
+        .tube { stroke-linecap: round; stroke-linejoin: round; fill: none; }
+        .no-pointer { pointer-events:none; }
+    ]]></style></defs><g id="hypoxia_brain_right_arm_layer"><circle cx="600" cy="230" fill="none" opacity="0.35" r="115" stroke="#315fd7" stroke-width="26" /><circle cx="600" cy="230" fill="#315fd7" opacity="0.13" r="76" /><path d="M 340 520 C 260 670, 250 950, 335 1165 C 390 1075, 398 775, 365 590 Z" fill="#315fd7" opacity="0.18" stroke="#355ed8" stroke-opacity="0.25" stroke-width="16" /><circle cx="600" cy="230" fill="none" opacity="0.45" r="123" stroke="#d83a3f" stroke-width="5" /><path d="M 340 520 C 260 670, 250 950, 335 1165 C 390 1075, 398 775, 365 590 Z" fill="none" opacity="0.38" stroke="#d83a3f" stroke-width="5" /></g></svg>

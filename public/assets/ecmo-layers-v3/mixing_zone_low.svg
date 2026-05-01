@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg baseProfile="full" height="1800" version="1.1" viewBox="0 0 1200 1800" width="1200" xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><style type="text/css"><![CDATA[
+        .soft-line { stroke-linecap: round; stroke-linejoin: round; }
+        .tube { stroke-linecap: round; stroke-linejoin: round; fill: none; }
+        .no-pointer { pointer-events:none; }
+    ]]></style></defs><g id="mixing_zone_low_layer"><ellipse cx="605" cy="900" fill="#8d58d7" opacity="0.14" rx="150" ry="72" stroke="#8d58d7" stroke-opacity="0.58" stroke-width="8" /><line class="soft-line" opacity="0.55" stroke="#ffffff" stroke-width="6" x1="475" x2="735" y1="900" y2="900" /></g></svg>

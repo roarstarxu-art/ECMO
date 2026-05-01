@@ -1,0 +1,14 @@
+请替换当前 ECMO 动画素材，使用 v4_reference_style_medical_illustration 素材包。
+
+解压到 /public/assets/ecmo-layers-v4/ 后读取 layer_manifest.json。
+
+要求：
+1. 不再使用旧版几何人偶图层。
+2. 所有 PNG 图层同一画布，使用 absolute inset-0 w-full h-full object-contain pointer-events-none 叠加。
+3. 使用 body_base.png 作为医学插画人体底图，vessels_base.png 作为体循环/肺循环基础血管层。
+4. 模式切换：VV 显示 ecmo_vv_circuit；VA 显示 ecmo_va_circuit + oxygen_va_overlay + hypoxia_brain_right_arm + mixing_zone_high；VAV 显示 ecmo_va_circuit + ecmo_vav_branch + oxygen_vav_overlay + mixing_zone_low。
+5. VA→VAV 滑块：progress=slider/100，vav_branch opacity=progress，oxygen_va=1-progress，oxygen_vav=progress，hypoxia=1-progress，mixing_high=1-progress，mixing_low=progress。
+6. 如果做血流动画，优先使用 ecmo_flow_paths.svg 中的 path id，不要从 PNG 自动识别路径。
+7. 页面风格保持白底、蓝白红、高级医学教学 UI。
+8. 不要把 ECMO 管路连接到监护仪、按钮、文字标签或非血管结构。
+9. 不要拉伸图片、不要改变图层坐标。

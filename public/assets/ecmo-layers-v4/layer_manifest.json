@@ -1,0 +1,66 @@
+{
+  "version": "v4_reference_style_medical_illustration",
+  "canvas": {
+    "width": 1024,
+    "height": 1536,
+    "ratio": "2:3",
+    "background": "transparent PNG layers"
+  },
+  "design_target": "match the supplied VA ECMO medical illustration: semi-transparent realistic adult body, clear heart/lungs/great vessels, white medical UI, blue-white-red palette",
+  "layer_order": [
+    "body_base.png",
+    "vessels_base.png",
+    "oxygen_*_overlay.png",
+    "ecmo_device_base.png",
+    "ecmo_*_circuit.png",
+    "ecmo_vav_branch.png",
+    "hypoxia_brain_right_arm.png",
+    "mixing_zone_*.png",
+    "HTML/CSS labels"
+  ],
+  "modes": {
+    "VV": [
+      "body_base.png",
+      "vessels_base.png",
+      "ecmo_device_base.png",
+      "ecmo_vv_circuit.png"
+    ],
+    "VA": [
+      "body_base.png",
+      "vessels_base.png",
+      "oxygen_va_overlay.png",
+      "ecmo_device_base.png",
+      "ecmo_va_circuit.png",
+      "hypoxia_brain_right_arm.png",
+      "mixing_zone_high.png"
+    ],
+    "VAV": [
+      "body_base.png",
+      "vessels_base.png",
+      "oxygen_vav_overlay.png",
+      "ecmo_device_base.png",
+      "ecmo_va_circuit.png",
+      "ecmo_vav_branch.png",
+      "mixing_zone_low.png"
+    ]
+  },
+  "animation": {
+    "va_to_vav": {
+      "progress": "0-1 from slider",
+      "ecmo_vav_branch.png": "opacity = progress",
+      "oxygen_va_overlay.png": "opacity = 1-progress",
+      "oxygen_vav_overlay.png": "opacity = progress",
+      "hypoxia_brain_right_arm.png": "opacity = 1-progress",
+      "mixing_zone_high.png": "opacity = 1-progress",
+      "mixing_zone_low.png": "opacity = progress"
+    },
+    "flow_paths": "ecmo_flow_paths.svg contains path ids for SVG motionPath or stroke-dashoffset animation"
+  },
+  "medical_constraints": [
+    "VA = venous drainage + arterial return; supports circulation",
+    "VV = venous drainage + venous return; supports oxygenation/CO2 removal, not direct circulation",
+    "VAV = VA plus additional oxygenated venous return branch to improve upper body oxygenation",
+    "Do not connect ECMO tubing to monitors, UI labels, or non-vascular structures",
+    "Femoral VA differential hypoxia: upper body/brain/right arm low oxygen, lower body better oxygenated; mixing zone high near aortic arch in VA and lower after VAV upgrade"
+  ]
+}

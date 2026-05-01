@@ -1,0 +1,312 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --bg: #f7fbff;
+  --panel: rgba(255, 255, 255, 0.86);
+  --line: rgba(34, 91, 177, 0.16);
+  --text: #0a3471;
+  --muted: #58709a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(circle at 82% 6%, rgba(34, 107, 214, 0.12), transparent 32rem),
+    radial-gradient(circle at 12% 92%, rgba(226, 56, 56, 0.1), transparent 24rem),
+    linear-gradient(180deg, #ffffff 0%, #f7fbff 44%, #edf5ff 100%);
+  color: var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(34, 91, 177, 0.18);
+  color: #0a3471;
+}
+
+@layer components {
+  .page-shell {
+    @apply min-h-screen px-4 pb-10 pt-5 sm:px-6 lg:px-8;
+  }
+
+  .content-wrap {
+    @apply mx-auto w-full max-w-7xl;
+  }
+
+  .glass-panel {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.94), rgba(246, 250, 255, 0.9));
+    border: 1px solid rgba(34, 91, 177, 0.14);
+    box-shadow: 0 18px 48px rgba(30, 96, 190, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.78);
+    backdrop-filter: blur(18px);
+  }
+
+  .thin-panel {
+    background: rgba(255, 255, 255, 0.78);
+    border: 1px solid rgba(34, 91, 177, 0.12);
+  }
+
+  .metric-tile {
+    @apply rounded-md border border-blue-100 bg-white px-3 py-2 shadow-sm;
+  }
+
+  .nav-link {
+    @apply rounded-md px-3 py-2 text-sm font-semibold text-blue-800 transition hover:bg-blue-50 hover:text-blue-950;
+  }
+
+  .primary-button {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border border-blue-700 bg-blue-700 px-4 py-2 text-sm font-semibold text-white shadow-glow transition hover:bg-blue-800 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .secondary-button {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border border-blue-100 bg-white px-4 py-2 text-sm font-semibold text-blue-800 transition hover:border-blue-200 hover:bg-blue-50 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .danger-band {
+    @apply border-red-200 bg-red-50 text-red-700;
+  }
+
+  .warning-band {
+    @apply border-red-100 bg-red-50 text-red-700;
+  }
+
+  .success-band {
+    @apply border-blue-100 bg-blue-50 text-blue-800;
+  }
+}
+
+.glass-panel .text-white,
+.thin-panel .text-white {
+  color: #0b3b82 !important;
+}
+
+.glass-panel .primary-button,
+.thin-panel .primary-button,
+.glass-panel .bg-blue-700.text-white,
+.thin-panel .bg-blue-700.text-white {
+  color: #ffffff !important;
+}
+
+.glass-panel .text-slate-100,
+.glass-panel .text-slate-200,
+.glass-panel .text-slate-300,
+.thin-panel .text-slate-100,
+.thin-panel .text-slate-200,
+.thin-panel .text-slate-300 {
+  color: rgba(10, 52, 113, 0.78) !important;
+}
+
+.glass-panel .text-slate-400,
+.glass-panel .text-slate-500,
+.thin-panel .text-slate-400,
+.thin-panel .text-slate-500 {
+  color: rgba(10, 52, 113, 0.58) !important;
+}
+
+.glass-panel .text-cyan-100,
+.glass-panel .text-cyan-200,
+.thin-panel .text-cyan-100,
+.thin-panel .text-cyan-200 {
+  color: #1e5fbf !important;
+}
+
+.glass-panel .text-amber-50,
+.glass-panel .text-amber-100,
+.thin-panel .text-amber-50,
+.thin-panel .text-amber-100 {
+  color: #a83220 !important;
+}
+
+.glass-panel .text-amber-200,
+.thin-panel .text-amber-200 {
+  color: #c2410c !important;
+}
+
+.glass-panel .text-teal-100,
+.thin-panel .text-teal-100 {
+  color: #0f766e !important;
+}
+
+.glass-panel .bg-slate-950\/25,
+.glass-panel .bg-slate-950\/30,
+.glass-panel .bg-slate-950\/35,
+.glass-panel .bg-black\/15,
+.thin-panel .bg-slate-950\/25,
+.thin-panel .bg-slate-950\/30,
+.thin-panel .bg-slate-950\/35 {
+  background-color: rgba(255, 255, 255, 0.72) !important;
+}
+
+.glass-panel .bg-amber-300\/10,
+.glass-panel .bg-amber-400\/10,
+.thin-panel .bg-amber-300\/10,
+.thin-panel .bg-amber-400\/10 {
+  background-color: rgba(255, 247, 237, 0.92) !important;
+}
+
+.glass-panel .border-amber-300\/20,
+.glass-panel .border-amber-300\/25,
+.glass-panel .border-amber-300\/35,
+.thin-panel .border-amber-300\/20,
+.thin-panel .border-amber-300\/25,
+.thin-panel .border-amber-300\/35 {
+  border-color: rgba(251, 146, 60, 0.42) !important;
+}
+
+.glass-panel .bg-teal-400\/10,
+.thin-panel .bg-teal-400\/10 {
+  background-color: rgba(240, 253, 250, 0.9) !important;
+}
+
+.glass-panel .border-teal-300\/35,
+.thin-panel .border-teal-300\/35 {
+  border-color: rgba(20, 184, 166, 0.35) !important;
+}
+
+.reference-flow {
+  stroke-dashoffset: 120;
+  animation-name: referenceFlow;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes referenceFlow {
+  0% {
+    stroke-dashoffset: 120;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.flow-line {
+  stroke-dasharray: 10 14;
+  animation: flowDash 2.2s linear infinite;
+  filter: drop-shadow(0 0 6px rgba(248, 113, 113, 0.45));
+}
+
+.flow-line.fast {
+  animation-duration: 1.45s;
+}
+
+.flow-line.slow {
+  animation-duration: 3s;
+}
+
+.monitor-trace {
+  stroke-dasharray: 980;
+  stroke-dashoffset: 980;
+  animation: traceDraw 2.2s linear infinite;
+}
+
+@keyframes traceDraw {
+  0% {
+    stroke-dashoffset: 980;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.perf-warning {
+  animation: perfBlink 1.2s ease-in-out infinite;
+}
+
+@keyframes perfBlink {
+  0%,
+  100% {
+    opacity: 0.38;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+.ecmo-layer-image {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+  pointer-events: none;
+  user-select: none;
+  transition: opacity 520ms ease, filter 520ms ease;
+}
+
+.ecmo-mode-tab-active {
+  color: #ffffff !important;
+}
+
+.ecmo-flow-dash {
+  stroke-dashoffset: 160;
+  animation-name: ecmoFlowDash;
+  animation-duration: var(--flow-duration, 3.6s);
+  animation-delay: var(--flow-delay, 0s);
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes ecmoFlowDash {
+  from {
+    stroke-dashoffset: 160;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.ecmo-hypoxia-blink {
+  animation: ecmoHypoxiaBlink 1.45s ease-in-out infinite;
+}
+
+@keyframes ecmoHypoxiaBlink {
+  0%,
+  100% {
+    filter: saturate(1);
+  }
+  50% {
+    filter: saturate(1.25) drop-shadow(0 0 18px rgba(37, 99, 235, 0.34));
+  }
+}
+
+.ecmo-monitor-line {
+  stroke-dasharray: 720;
+  stroke-dashoffset: 720;
+  animation: ecmoMonitorTrace 2.4s linear infinite;
+}
+
+@keyframes ecmoMonitorTrace {
+  from {
+    stroke-dashoffset: 720;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.text-balance {
+  text-wrap: balance;
+}

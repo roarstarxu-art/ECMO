@@ -1,0 +1,121 @@
+{
+  "version": "v3_medical_illustration_connected_circulation",
+  "canvas": {
+    "width": 1200,
+    "height": 1800,
+    "aspect": "2:3",
+    "background": "transparent PNG / SVG viewBox 0 0 1200 1800"
+  },
+  "design_principles": [
+    "医学插画风前端叠层资产，不是完整海报截图",
+    "动脉和静脉通过心脏与肺循环形成闭环：体静脉→右心→肺循环→左心→体循环→体静脉",
+    "ECMO管路独立于基础血管层，便于动画显示/隐藏",
+    "所有图层同一画布尺寸、同一坐标系，适合Codex绝对定位叠加"
+  ],
+  "layers": [
+    {
+      "file": "body_base.png",
+      "svg": "body_base.svg",
+      "order": 1,
+      "role": "半透明人体+心肺器官底图"
+    },
+    {
+      "file": "vessels_base.png",
+      "svg": "vessels_base.svg",
+      "order": 2,
+      "role": "基础动静脉+肺循环/体循环闭环定位层"
+    },
+    {
+      "file": "oxygen_va_overlay.png",
+      "svg": "oxygen_va_overlay.svg",
+      "order": 3,
+      "role": "VA差异性低氧热力层"
+    },
+    {
+      "file": "oxygen_vav_overlay.png",
+      "svg": "oxygen_vav_overlay.svg",
+      "order": 3,
+      "role": "VAV改善后氧供热力层"
+    },
+    {
+      "file": "ecmo_device_base.png",
+      "svg": "ecmo_device_base.svg",
+      "order": 4,
+      "role": "ECMO泵与膜肺设备底座"
+    },
+    {
+      "file": "ecmo_va_circuit.png",
+      "svg": "ecmo_va_circuit.svg",
+      "order": 5,
+      "role": "VA静脉引流+动脉回输管路"
+    },
+    {
+      "file": "ecmo_vv_circuit.png",
+      "svg": "ecmo_vv_circuit.svg",
+      "order": 5,
+      "role": "VV静脉引流+静脉回输管路"
+    },
+    {
+      "file": "ecmo_vav_branch.png",
+      "svg": "ecmo_vav_branch.svg",
+      "order": 6,
+      "role": "VAV新增静脉回输分支"
+    },
+    {
+      "file": "hypoxia_brain_right_arm.png",
+      "svg": "hypoxia_brain_right_arm.svg",
+      "order": 7,
+      "role": "脑部/右上肢低氧警示"
+    },
+    {
+      "file": "mixing_zone_high.png",
+      "svg": "mixing_zone_high.svg",
+      "order": 8,
+      "role": "主动脉弓高位混合区"
+    },
+    {
+      "file": "mixing_zone_low.png",
+      "svg": "mixing_zone_low.svg",
+      "order": 8,
+      "role": "降/腹主动脉低位混合区"
+    }
+  ],
+  "mode_visibility": {
+    "VV": [
+      "body_base",
+      "vessels_base",
+      "ecmo_device_base",
+      "ecmo_vv_circuit"
+    ],
+    "VA": [
+      "body_base",
+      "vessels_base",
+      "oxygen_va_overlay",
+      "ecmo_device_base",
+      "ecmo_va_circuit",
+      "hypoxia_brain_right_arm",
+      "mixing_zone_high"
+    ],
+    "VAV": [
+      "body_base",
+      "vessels_base",
+      "oxygen_vav_overlay",
+      "ecmo_device_base",
+      "ecmo_va_circuit",
+      "ecmo_vav_branch",
+      "mixing_zone_low"
+    ]
+  },
+  "animation_suggestion": {
+    "va_to_vav_slider": {
+      "progress": "slider/100",
+      "ecmo_vav_branch_opacity": "progress",
+      "oxygen_va_overlay_opacity": "1-progress",
+      "oxygen_vav_overlay_opacity": "progress",
+      "hypoxia_brain_right_arm_opacity": "1-progress",
+      "mixing_zone_high_opacity": "1-progress",
+      "mixing_zone_low_opacity": "progress"
+    },
+    "flow_particles": "建议优先使用SVG原路径做motionPath，PNG只做叠层展示。"
+  }
+}
