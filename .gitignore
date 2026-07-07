@@ -5,3 +5,9 @@ dist
 .DS_Store
 *.log
 .env*
+
+# Local Netlify folder
+.netlify
+
+# Local visual checks
+output/

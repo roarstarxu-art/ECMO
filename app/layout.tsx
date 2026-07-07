@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { AppHeader } from "@/components/AppHeader";
+import { IphonePreviewFrame } from "@/components/IphonePreviewFrame";
 
 export const metadata: Metadata = {
   title: "ECMO 模式选择培训系统",
@@ -11,8 +12,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="zh-CN">
       <body>
-        <AppHeader />
-        {children}
+        <IphonePreviewFrame>
+          <AppHeader />
+          {children}
+        </IphonePreviewFrame>
       </body>
     </html>
   );

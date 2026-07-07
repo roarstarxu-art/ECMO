@@ -19,11 +19,11 @@ export function MonitorWave({ state }: MonitorWaveProps) {
       : "M0 72 H28 L34 58 L42 88 L54 70 H90 L98 48 L106 94 L118 70 H170 L178 58 L188 86 L200 70 H246 L254 50 L262 92 L274 70 H340";
 
   return (
-    <section className="glass-panel rounded-lg p-4">
-      <div className="mb-3 flex items-center justify-between">
+    <section className="glass-panel rounded-lg p-3">
+      <div className="mb-2 flex items-center justify-between">
         <div>
-          <p className="text-xs uppercase tracking-[0.22em] text-blue-700/70">Monitor</p>
-          <h2 className="text-lg font-semibold text-blue-950">监护波形</h2>
+          <p className="text-[11px] uppercase tracking-[0.2em] text-blue-700/70">Monitor</p>
+          <h2 className="text-base font-semibold text-blue-950">监护波形</h2>
         </div>
         <span
           className={cn(
@@ -37,7 +37,7 @@ export function MonitorWave({ state }: MonitorWaveProps) {
         </span>
       </div>
       <div className="relative overflow-hidden rounded-md border border-cyan-200/10 bg-slate-950/50">
-        <svg viewBox="0 0 340 140" className="h-28 w-full">
+        <svg viewBox="0 0 340 140" className="h-20 w-full">
           <defs>
             <pattern id="monitor-grid" width="20" height="20" patternUnits="userSpaceOnUse">
               <path d="M20 0H0V20" fill="none" stroke="rgba(125,211,252,0.08)" strokeWidth="1" />

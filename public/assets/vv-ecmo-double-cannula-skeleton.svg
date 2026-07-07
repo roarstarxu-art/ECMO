@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">VV-ECMO 模式</title>
+  <desc id="desc">VV-ECMO 双管模式低保真医学骨架图。右股静脉引流脱氧静脉血，经过 ECMO 血泵和膜肺/氧合器后，经右颈内静脉静脉回输至上腔静脉/右心房方向。</desc>
+
+  <defs>
+    <marker id="arrow-blue" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M2,2 L16,9 L2,16 Z" fill="#1473e6" />
+    </marker>
+    <marker id="arrow-red" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M2,2 L16,9 L2,16 Z" fill="#e11d48" />
+    </marker>
+    <marker id="arrow-thin-red" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1 L10,6 L1,11 Z" fill="#e11d48" />
+    </marker>
+    <marker id="arrow-thin-blue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1 L10,6 L1,11 Z" fill="#1473e6" />
+    </marker>
+    <style>
+      .label { font-family: "Noto Sans SC", "Microsoft YaHei", Arial, sans-serif; font-size: 22px; fill: #111827; }
+      .small { font-family: "Noto Sans SC", "Microsoft YaHei", Arial, sans-serif; font-size: 17px; fill: #374151; }
+      .tiny { font-family: "Noto Sans SC", "Microsoft YaHei", Arial, sans-serif; font-size: 15px; fill: #4b5563; }
+      .title { font-family: "Noto Sans SC", "Microsoft YaHei", Arial, sans-serif; font-size: 42px; font-weight: 700; fill: #111827; }
+      .body { fill: none; stroke: #111827; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+      .guide { fill: none; stroke: #9ca3af; stroke-width: 2; stroke-dasharray: 5 7; stroke-linecap: round; }
+      .organ { fill: #ffffff; stroke: #111827; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+      .heart-right { fill: #dbeafe; stroke: #1473e6; stroke-width: 3.5; stroke-linejoin: round; }
+      .heart-left { fill: #ffe4e6; stroke: #e11d48; stroke-width: 3.5; stroke-linejoin: round; }
+      .vein { fill: none; stroke: #1473e6; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; opacity: 0.72; }
+      .tube-blue { fill: none; stroke: #1473e6; stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#arrow-blue); }
+      .tube-red { fill: none; stroke: #e11d48; stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#arrow-red); }
+      .flow-blue { fill: none; stroke: #1473e6; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#arrow-thin-blue); }
+      .flow-red { fill: none; stroke: #e11d48; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#arrow-thin-red); }
+      .device { fill: #ffffff; stroke: #111827; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+      .blue-label { fill: #1473e6; }
+      .red-label { fill: #e11d48; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="900" fill="#ffffff" />
+  <text x="600" y="58" text-anchor="middle" class="title">VV-ECMO 模式</text>
+  <text x="600" y="88" text-anchor="middle" class="tiny">双静脉管路：右股静脉引流，右颈内静脉静脉回输</text>
+
+  <!-- Low-fidelity frontal body skeleton, matching the supplied hand sketch. -->
+  <path class="body" d="M600 126
+    C555 116 518 134 493 168
+    C471 198 472 235 494 263
+    C524 302 589 316 648 301
+    C706 286 744 245 733 209
+    C722 169 658 139 600 126 Z" />
+  <path class="body" d="M600 318 C604 420 604 550 602 680" />
+  <path class="body" d="M602 680 C555 723 512 768 462 833" />
+  <path class="body" d="M602 680 C662 731 740 765 838 842" />
+  <path class="body" d="M438 420 C490 405 548 400 600 400" />
+  <path class="body" d="M600 400 C665 396 733 395 795 400" />
+  <text x="500" y="150" class="tiny">患者右侧</text>
+
+  <!-- Central venous landmarks. Patient right is on the viewer's left. -->
+  <path class="guide" d="M506 676 L434 650" />
+  <text x="354" y="656" class="label blue-label">右股静脉</text>
+  <path class="guide" d="M612 382 L508 382" />
+  <text x="400" y="328" class="label blue-label">右颈内静脉</text>
+  <path class="guide" d="M612 382 L530 416" />
+  <text x="390" y="430" class="label blue-label">上腔静脉</text>
+  <text x="390" y="458" class="label blue-label">/右心房方向</text>
+
+  <!-- Heart and lungs. -->
+  <path class="organ" d="M756 214
+    C724 222 708 256 712 302
+    C716 352 745 383 787 382
+    C801 330 799 270 781 226
+    C775 216 766 212 756 214 Z" />
+  <path class="organ" d="M844 214
+    C878 221 896 256 892 304
+    C888 352 858 382 815 382
+    C801 330 803 270 822 226
+    C828 216 836 212 844 214 Z" />
+  <text x="804" y="192" text-anchor="middle" class="label">双肺</text>
+  <path class="heart-right" d="M628 340
+    C598 340 580 364 584 394
+    C588 426 614 446 642 438
+    C663 432 675 408 670 382
+    C666 356 652 340 628 340 Z" />
+  <path class="heart-left" d="M708 340
+    C678 340 660 364 664 394
+    C668 426 694 446 722 438
+    C743 432 755 408 750 382
+    C746 356 732 340 708 340 Z" />
+  <text x="628" y="468" text-anchor="middle" class="label red-label">右心</text>
+  <text x="708" y="468" text-anchor="middle" class="label red-label">左心</text>
+
+  <!-- Internal circulation after venous return: right heart to lungs to left heart to systemic flow. -->
+  <path class="flow-red" d="M654 370 C690 318 726 290 760 278" />
+  <text x="678" y="322" class="small red-label">右心→双肺</text>
+  <path class="flow-red" d="M858 370 C820 410 770 424 724 404" />
+  <text x="794" y="444" class="small red-label">双肺→左心</text>
+  <path class="flow-red" d="M724 404 C752 448 786 494 820 530" />
+  <text x="700" y="604" class="label red-label">主动脉/体循环方向</text>
+
+  <!-- ECMO pump and oxygenator on the left, as in the sketch. -->
+  <g transform="translate(230 560)">
+    <circle cx="58" cy="58" r="42" class="device" />
+    <circle cx="58" cy="58" r="16" fill="#ffffff" stroke="#111827" stroke-width="3" />
+    <path d="M58 22 C78 42 80 72 58 94 C38 74 36 44 58 22 Z" fill="none" stroke="#111827" stroke-width="3" />
+    <text x="58" y="120" text-anchor="middle" class="label">ECMO血泵</text>
+  </g>
+
+  <g transform="translate(210 360) rotate(-13 75 58)">
+    <path d="M18 8 H130 L154 94 H40 Z" class="device" />
+    <path d="M45 30 H124 M50 50 H132 M56 70 H140" stroke="#6b7280" stroke-width="3" stroke-linecap="round" />
+    <text x="86" y="58" text-anchor="middle" class="small">膜肺</text>
+    <text x="86" y="82" text-anchor="middle" class="small">氧合器</text>
+  </g>
+  <text x="286" y="488" text-anchor="middle" class="label">膜肺/氧合器</text>
+
+  <!-- Extracorporeal VV-ECMO tubes. Two cannulas only. -->
+  <path class="tube-blue" d="M506 676
+    C440 660 376 650 320 620
+    C300 609 294 604 288 618" />
+  <path class="tube-blue" d="M288 560
+    C286 518 282 486 282 456
+    C282 430 292 410 326 399" />
+  <text x="330" y="702" text-anchor="middle" class="label blue-label">右股静脉引流管</text>
+  <text x="330" y="730" text-anchor="middle" class="small blue-label">脱氧静脉血</text>
+  <text x="128" y="600" class="small blue-label">引流至血泵</text>
+  <text x="78" y="420" class="small blue-label">血泵至膜肺/氧合器</text>
+
+  <path class="tube-red" d="M326 399
+    C410 366 508 368 612 382" />
+  <text x="118" y="286" class="label red-label">右颈内静脉回输管</text>
+  <text x="122" y="314" class="small red-label">静脉回输 / 氧合后血液</text>
+
+  <text x="476" y="344" class="small red-label">氧合后血液回输</text>
+
+  <!-- Minimal legend, kept out of the medical pathway. -->
+  <g transform="translate(890 678)">
+    <rect x="0" y="0" width="250" height="118" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="2" />
+    <path d="M24 32 H86" class="tube-blue" />
+    <text x="104" y="39" class="small">蓝色：脱氧静脉血</text>
+    <path d="M24 78 H86" class="tube-red" />
+    <text x="104" y="85" class="small">红色：静脉回输</text>
+  </g>
+</svg>
