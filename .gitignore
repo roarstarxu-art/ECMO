@@ -11,3 +11,6 @@ dist
 
 # Local visual checks
 output/
+
+# Static export output
+out/
